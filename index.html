@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Geek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="quiz-container">
+    <section class="quiz-card">
+      <h1>Quiz Geek</h1>
+      <p class="intro">Responda 3 perguntas sobre Breaking Bad.</p>
+
+      <form id="quiz-form" class="quiz-form">
+        <fieldset class="question">
+          <legend>1. Qual é o nome do personagem principal?</legend>
+          <label>
+            <input type="radio" name="q1" value="wrong" />
+            Jesse Pinkman
+          </label>
+          <label>
+            <input type="radio" name="q1" value="correct" />
+            Walter White
+          </label>
+          <label>
+            <input type="radio" name="q1" value="wrong" />
+            Saul Goodman
+          </label>
+          <p class="feedback" id="feedback-q1"></p>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>2. Qual é o apelido usado por Walter White?</legend>
+          <label>
+            <input type="radio" name="q2" value="wrong" />
+            Tuco
+          </label>
+          <label>
+            <input type="radio" name="q2" value="correct" />
+            Heisenberg
+          </label>
+          <label>
+            <input type="radio" name="q2" value="wrong" />
+            Hank
+          </label>
+          <p class="feedback" id="feedback-q2"></p>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>3. Quem é o parceiro de Walter na maior parte da série?</legend>
+          <label>
+            <input type="radio" name="q3" value="correct" />
+            Jesse Pinkman
+          </label>
+          <label>
+            <input type="radio" name="q3" value="wrong" />
+            Gustavo Fring
+          </label>
+          <label>
+            <input type="radio" name="q3" value="wrong" />
+            Mike Ehrmantraut
+          </label>
+          <p class="feedback" id="feedback-q3"></p>
+        </fieldset>
+
+        <button type="submit" class="submit-button">Ver resultado</button>
+      </form>
+
+      <section id="result" class="result" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
